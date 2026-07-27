@@ -1,0 +1,46 @@
+[
+  {
+    "metadata": {
+      "event_type": "USER_LOGIN",
+      "event_timestamp": "2026-07-27T14:20:00Z",
+      "id": "evt-001"
+    },
+    "principal": {
+      "ip": "185.220.101.5"
+    },
+    "target": {
+      "hostname": "prod-db-server-01",
+      "user": {
+        "userid": "admin_root"
+      }
+    },
+    "security_result": {
+      "action": "BLOCK"
+    },
+    "network": {
+      "application_protocol": "SSH"
+    }
+  },
+  {
+    "metadata": {
+      "event_type": "USER_LOGIN",
+      "event_timestamp": "2026-07-27T14:20:10Z",
+      "id": "evt-002"
+    },
+    "principal": {
+      "ip": "185.220.101.5"
+    },
+    "target": {
+      "hostname": "prod-db-server-01",
+      "user": {
+        "userid": "admin_root"
+      }
+    },
+    "security_result": {
+      "action": "ALLOW"
+    },
+    "network": {
+      "application_protocol": "SSH"
+    }
+  }
+]
